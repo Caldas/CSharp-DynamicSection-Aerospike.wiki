@@ -2,7 +2,7 @@ Welcome to the C# DynamicSection Aerospike Plugin wiki!
 
 ## About the project
 
-The project was created to allow change C# custom ConfigurationSection properties based on defined storage. 
+The [C# DynamicSection project](https://github.com/vtex/CSharp-DynamicSection) was created to allow change C# custom ConfigurationSection properties based on defined storage. 
 
 ## This Plugin
 
